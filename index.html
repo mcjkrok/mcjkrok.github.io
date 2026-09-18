@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maciej Krok — DevOps · Cloud · AI</title>
+<meta name="description" content="Third-year IT student in Wrocław building Python services with the full delivery chain: Docker, Kubernetes, CI/CD and monitoring.">
+<link rel="canonical" href="https://mcjkrok.github.io/">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+
+<!-- Link previews (LinkedIn, Slack, messengers) -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Maciej Krok">
+<meta property="og:title" content="Maciej Krok — DevOps · Cloud · AI">
+<meta property="og:description" content="Third-year IT student in Wrocław building Python services with the full delivery chain: Docker, Kubernetes, CI/CD and monitoring.">
+<meta property="og:url" content="https://mcjkrok.github.io/">
+<meta property="og:image" content="https://mcjkrok.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Maciej Krok — DevOps, Cloud, AI">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Maciej Krok — DevOps · Cloud · AI">
+<meta name="twitter:description" content="Third-year IT student in Wrocław building Python services with the full delivery chain: Docker, Kubernetes, CI/CD and monitoring.">
+<meta name="twitter:image" content="https://mcjkrok.github.io/og-image.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Maciej Krok",
+  "url": "https://mcjkrok.github.io/",
+  "email": "mailto:mcjkrok@gmail.com",
+  "jobTitle": "Junior DevOps / Cloud / AI",
+  "address": { "@type": "PostalAddress", "addressLocality": "Wrocław", "addressCountry": "PL" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "DSW Wrocław" },
+  "knowsAbout": ["DevOps", "Kubernetes", "Docker", "CI/CD", "Cloud", "Python", "Large Language Models"],
+  "sameAs": ["https://github.com/mcjkrok"]
+}
+</script>
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-soft: #f6f8fa;
+    --fg: #1f2328;
+    --fg-muted: #59636e;
+    --border: #d1d9e0;
+    --accent: #0969da;
+    --tag-bg: #eef2f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --bg-soft: #151b23;
+      --fg: #e6edf3;
+      --fg-muted: #9198a1;
+      --border: #2a313c;
+      --accent: #4493f8;
+      --tag-bg: #1c2430;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 4rem;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* ---- header ---- */
+  header { margin-bottom: 3.5rem; }
+
+  h1 {
+    font-size: clamp(2rem, 6vw, 2.6rem);
+    line-height: 1.15;
+    margin: 0 0 .4rem;
+    letter-spacing: -0.02em;
+  }
+
+  .role {
+    font-size: 1.05rem;
+    color: var(--accent);
+    font-weight: 600;
+    margin: 0 0 1.25rem;
+  }
+
+  .intro {
+    font-size: 1.05rem;
+    color: var(--fg-muted);
+    margin: 0 0 1.5rem;
+    max-width: 60ch;
+  }
+
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+
+  .links a {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    padding: .45rem .9rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    font-size: .9rem;
+    color: var(--fg);
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .links a:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+    background: var(--bg-soft);
+  }
+
+  /* ---- sections ---- */
+  h2 {
+    font-size: .8rem;
+    text-transform: uppercase;
+    letter-spacing: .1em;
+    color: var(--fg-muted);
+    font-weight: 600;
+    margin: 0 0 1.25rem;
+    padding-bottom: .6rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section { margin-bottom: 3.5rem; }
+
+  /* ---- project cards ---- */
+  .card {
+    display: block;
+    padding: 1.25rem 1.4rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    margin-bottom: .9rem;
+    color: inherit;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .card:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .card h3 {
+    margin: 0 0 .4rem;
+    font-size: 1.05rem;
+    color: var(--accent);
+  }
+
+  /* not-yet-published project: no link, no hover affordance */
+  .card--wip { cursor: default; }
+  .card--wip:hover { border-color: var(--border); transform: none; }
+  .card--wip h3 { color: var(--fg-muted); }
+
+  .wip {
+    font-size: .7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    padding: .1rem .45rem;
+    margin-left: .4rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--fg-muted);
+    vertical-align: middle;
+  }
+
+  .card p {
+    margin: 0 0 .85rem;
+    color: var(--fg-muted);
+    font-size: .95rem;
+  }
+
+  .tags { display: flex; flex-wrap: wrap; gap: .35rem; }
+
+  .tag {
+    font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+    font-size: .75rem;
+    padding: .15rem .5rem;
+    border-radius: 5px;
+    background: var(--tag-bg);
+    color: var(--fg-muted);
+  }
+
+  /* ---- values ---- */
+  .values li {
+    margin-bottom: .9rem;
+    color: var(--fg-muted);
+  }
+  .values strong { color: var(--fg); }
+  .values { padding-left: 1.1rem; margin: 0; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding-top: 1.5rem;
+    font-size: .875rem;
+    color: var(--fg-muted);
+  }
+
+  /* keyboard navigation stays visible */
+  a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* respect users who ask for less motion */
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    .card:hover { transform: none; }
+  }
+
+  /* saving the page as PDF should look deliberate */
+  @media print {
+    :root {
+      --bg: #fff; --bg-soft: #fff; --fg: #000;
+      --fg-muted: #333; --border: #999; --accent: #000; --tag-bg: #fff;
+    }
+    .wrap { padding: 0; max-width: none; }
+    .card { break-inside: avoid; page-break-inside: avoid; }
+    .card:hover { transform: none; }
+    .links a { border: none; padding: 0 .75rem 0 0; }
+    a[href^="http"]::after {
+      content: " (" attr(href) ")";
+      font-size: .75em;
+      color: #555;
+      word-break: break-all;
+    }
+    footer { margin-top: 1rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Maciej Krok</h1>
+    <p class="role">DevOps · Cloud · AI</p>
+    <p class="intro">
+      Third-year IT student at DSW Wrocław. I build Python services together with the
+      whole delivery chain around them — containers, Kubernetes, CI/CD and monitoring.
+      Currently looking for a junior DevOps / Cloud / AI role.
+    </p>
+    <div class="links">
+      <a href="https://github.com/mcjkrok">GitHub</a>
+      <a href="mailto:mcjkrok@gmail.com">mcjkrok@gmail.com</a>
+      <a href="https://mcjkrok.github.io/status-watch/">Live status page</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Projects</h2>
+
+    <a class="card" href="https://github.com/mcjkrok/ai-platform-starter">
+      <h3>ai-platform-starter</h3>
+      <p>
+        A miniature internal AI platform — an LLM gateway with a full DevOps stack:
+        kustomize base/overlays for dev and prod, health and readiness probes, an HPA,
+        and Prometheus + Grafana monitoring with low-cardinality metrics.
+      </p>
+      <div class="tags">
+        <span class="tag">FastAPI</span><span class="tag">Kubernetes</span>
+        <span class="tag">kustomize</span><span class="tag">Prometheus</span>
+        <span class="tag">Grafana</span><span class="tag">Ollama</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/mcjkrok/nexus">
+      <h3>nexus</h3>
+      <p>
+        A fully offline AI assistant on Ollama with a PySide6 GUI: function calling across
+        30 tools, semantic memory on ChromaDB, speech in and out, and a hands-free wake
+        word. Nothing leaves the machine — no cloud API is involved at any point.
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">PySide6</span>
+        <span class="tag">Ollama</span><span class="tag">ChromaDB</span>
+        <span class="tag">Vosk</span><span class="tag">SQLite</span>
+      </div>
+    </a>
+
+    <a class="card" href="https://github.com/mcjkrok/status-watch">
+      <h3>status-watch</h3>
+      <p>
+        Serverless uptime monitor for sites and APIs, running entirely on a GitHub Actions
+        cron and publishing a static status page to GitHub Pages. History lives in git
+        instead of a database — zero infrastructure, zero cost, full audit trail.
+      </p>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">httpx</span>
+        <span class="tag">GitHub Actions</span><span class="tag">GitHub Pages</span>
+      </div>
+    </a>
+
+    <div class="card card--wip">
+      <h3>logsage <span class="wip">in progress</span></h3>
+      <p>
+        AI log analyzer: paste raw logs, get a diagnosis with root-cause candidates and
+        next steps, deployed to Kubernetes through a GitOps loop. Still being built —
+        the repository will be published once it is finished.
+      </p>
+      <div class="tags">
+        <span class="tag">FastAPI</span><span class="tag">OpenAI API</span>
+        <span class="tag">Docker</span><span class="tag">Kubernetes</span>
+        <span class="tag">GitHub Actions</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Working with</h2>
+    <div class="tags">
+      <span class="tag">Python</span><span class="tag">FastAPI</span>
+      <span class="tag">Linux</span><span class="tag">Docker</span>
+      <span class="tag">Kubernetes</span><span class="tag">ArgoCD</span>
+      <span class="tag">GitHub Actions</span><span class="tag">Prometheus</span>
+      <span class="tag">Grafana</span><span class="tag">Git</span>
+      <span class="tag">OpenAI API</span><span class="tag">Ollama</span>
+      <span class="tag">SQLite</span><span class="tag">ChromaDB</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>How I work</h2>
+    <ul class="values">
+      <li>
+        <strong>Deployments that are actually verified.</strong> A manifest that passes a
+        linter but fails on a real cluster is not finished. Running it first is how I found
+        that <code>runAsNonRoot</code> cannot verify a non-numeric container user.
+      </li>
+      <li>
+        <strong>Documenting decisions, not just commands.</strong> My READMEs carry a
+        design-decisions section covering the trade-offs and the traps I hit, so the
+        reasoning survives after the code is written.
+      </li>
+      <li>
+        <strong>Local-first where it makes sense.</strong> Several of my projects run
+        entirely offline, because sending logs or personal context to a third-party API is
+        often not an option in real organisations.
+      </li>
+    </ul>
+  </section>
+
+  <footer>
+    Built as a single static page, served from GitHub Pages ·
+    <a href="https://github.com/mcjkrok/mcjkrok.github.io">source</a>
+  </footer>
+
+</div>
+</body>
+</html>
