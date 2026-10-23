@@ -184,6 +184,18 @@
     vertical-align: middle;
   }
 
+  /* featured project: screenshot on top of the card */
+  .card-shot {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 940 / 470;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+    margin-bottom: 1rem;
+    background: #0d1117;
+  }
+
   .card p {
     margin: 0 0 .85rem;
     color: var(--fg-muted);
@@ -258,6 +270,7 @@
     <p class="intro">
       Third-year IT student at DSW Wrocław. I build Python services together with the
       whole delivery chain around them — containers, Kubernetes, CI/CD and monitoring.
+      I also run my own production server on Oracle Cloud, managed through a panel I wrote.
       Currently looking for a junior DevOps / Cloud / AI role.
     </p>
     <div class="links">
@@ -269,6 +282,25 @@
 
   <section>
     <h2>Projects</h2>
+
+    <a class="card" href="https://github.com/mcjkrok/myserver-os">
+      <img class="card-shot" src="img/myserver-os.png" width="940" height="470"
+           alt="MyServer OS dashboard: server health score, CPU, RAM and disk charts" loading="lazy">
+      <h3>myserver-os</h3>
+      <p>
+        A control panel for my own Linux server, running in production on Oracle Cloud (ARM64).
+        Single sign-on for every service on the host through nginx <code>auth_request</code>,
+        Docker management, an automation engine with nested conditions, auto-resolving incidents,
+        2FA, one-click app installs with Let's Encrypt and a web terminal that survives dropped
+        connections.
+      </p>
+      <div class="tags">
+        <span class="tag">FastAPI</span><span class="tag">nginx</span>
+        <span class="tag">Docker</span><span class="tag">systemd</span>
+        <span class="tag">WebSocket</span><span class="tag">SQLite</span>
+        <span class="tag">Oracle Cloud</span>
+      </div>
+    </a>
 
     <a class="card" href="https://github.com/mcjkrok/ai-platform-starter">
       <h3>ai-platform-starter</h3>
@@ -330,10 +362,12 @@
     <h2>Working with</h2>
     <div class="tags">
       <span class="tag">Python</span><span class="tag">FastAPI</span>
-      <span class="tag">Linux</span><span class="tag">Docker</span>
+      <span class="tag">Linux</span><span class="tag">nginx</span>
+      <span class="tag">systemd</span><span class="tag">Docker</span>
       <span class="tag">Kubernetes</span><span class="tag">ArgoCD</span>
       <span class="tag">GitHub Actions</span><span class="tag">Prometheus</span>
-      <span class="tag">Grafana</span><span class="tag">Git</span>
+      <span class="tag">Grafana</span><span class="tag">Oracle Cloud</span>
+      <span class="tag">Git</span>
       <span class="tag">OpenAI API</span><span class="tag">Ollama</span>
       <span class="tag">SQLite</span><span class="tag">ChromaDB</span>
     </div>
